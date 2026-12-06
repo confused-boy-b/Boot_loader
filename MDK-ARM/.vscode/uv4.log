@@ -1,0 +1,3 @@
+Load "Boot_loader\\Boot_loader.axf" 
+Erase Done.Programming Done.Verify OK.Application running ...
+Flash Load finished at 18:57:04

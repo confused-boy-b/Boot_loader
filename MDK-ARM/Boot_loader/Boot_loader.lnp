@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"boot_loader\startup_stm32f103xb.o"
+"boot_loader\main.o"
+"boot_loader\gpio.o"
+"boot_loader\dma.o"
+"boot_loader\usart.o"
+"boot_loader\stm32f1xx_it.o"
+"boot_loader\stm32f1xx_hal_msp.o"
+"boot_loader\stm32f1xx_hal_gpio_ex.o"
+"boot_loader\stm32f1xx_hal_uart.o"
+"boot_loader\stm32f1xx_hal.o"
+"boot_loader\stm32f1xx_hal_rcc.o"
+"boot_loader\stm32f1xx_hal_rcc_ex.o"
+"boot_loader\stm32f1xx_hal_gpio.o"
+"boot_loader\stm32f1xx_hal_dma.o"
+"boot_loader\stm32f1xx_hal_cortex.o"
+"boot_loader\stm32f1xx_hal_pwr.o"
+"boot_loader\stm32f1xx_hal_flash.o"
+"boot_loader\stm32f1xx_hal_flash_ex.o"
+"boot_loader\stm32f1xx_hal_exti.o"
+"boot_loader\system_stm32f1xx.o"
+"boot_loader\boot_loader.o"
+--library_type=microlib --strict --scatter "Boot_loader\Boot_loader.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Boot_loader.map" -o Boot_loader\Boot_loader.axf
